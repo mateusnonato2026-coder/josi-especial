@@ -1,0 +1,16 @@
+UM CANTINHO NOSSO - SITE PARA JOSI
+
+COMO PUBLICAR DE GRAÇA PELO CELULAR (NETLIFY DROP)
+1. Extraia o arquivo ZIP para uma pasta chamada um-cantinho-nosso.
+2. Abra https://app.netlify.com/drop no navegador.
+3. Entre ou crie uma conta gratuita no Netlify.
+4. Envie a pasta um-cantinho-nosso (a pasta que contém index.html e a pasta fotos).
+5. Aguarde a publicação. O Netlify vai gerar um endereço terminado em netlify.app.
+6. Copie o endereço e envie para a Josi.
+
+IMPORTANTE:
+- Não envie apenas o arquivo index.html: mantenha a pasta fotos junto dele.
+- O site é público para quem tiver o link. As fotos também ficarão acessíveis pela internet.
+- Para alterar o texto, abra index.html em um editor de texto e procure as frases.
+- Para trocar fotos, substitua os arquivos foto1.jpg até foto7.jpg mantendo os mesmos nomes.
+- Para atualizar o site, envie novamente a pasta atualizada no painel de deploy do Netlify.
